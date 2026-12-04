@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.220010|fc=1
+test_cases:
+- expected_values:
+    BLAZER_MAF: 0
+  response: '7E8056200100000'
+- expected_values:
+    BLAZER_MAF: 3.35
+  response: 7E805620010014F
+- expected_values:
+    BLAZER_MAF: 4.4
+  response: 7E80562001001B8

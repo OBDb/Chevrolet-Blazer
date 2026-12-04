@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     BLAZER_VSS: 87
   response: 7E80462000D57
+- expected_values:
+    BLAZER_VSS: null
+  response: 7E80462000DFF

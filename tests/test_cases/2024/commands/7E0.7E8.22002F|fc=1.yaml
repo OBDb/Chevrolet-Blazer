@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22002F|fc=1
+test_cases:
+- expected_values:
+    BLAZER_FLI: 28.62745
+  response: 7E80462002F49
+- expected_values:
+    BLAZER_FLI: 29.01961
+  response: 7E80462002F4A
+- expected_values:
+    BLAZER_FLI: 29.80392
+  response: 7E80462002F4C
+- expected_values:
+    BLAZER_FLI: 30.19608
+  response: 7E80462002F4D
