@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22005C|fc=1
 test_cases:
 - expected_values:
-    BLAZER_EOT: 79
-  response: 7E80462005C77
+    BLAZER_EOT: 58
+  response: 7E80462005C62
 - expected_values:
     BLAZER_EOT: 98
   response: 7E80462005C8A
