@@ -4,8 +4,8 @@ test_cases:
     BLAZER_VSS: 0
   response: 7E80462000D00
 - expected_values:
-    BLAZER_VSS: 87
-  response: 7E80462000D57
+    BLAZER_VSS: 110
+  response: 7E80462000D6E
 - expected_values:
     BLAZER_VSS: null
   response: 7E80462000DFF
