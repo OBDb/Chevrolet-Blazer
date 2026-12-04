@@ -1,0 +1,5 @@
+command_id: 241.641.224008
+test_cases:
+- expected_values:
+    BLAZER_TID_RL: 2014374131
+  response: 641076240087810E8F3

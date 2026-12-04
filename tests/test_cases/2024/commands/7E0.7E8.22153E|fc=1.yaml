@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22153E|fc=1
+test_cases:
+- expected_values:
+    BLAZER_EOT_DA11: 78
+  response: 7E80462153E76
+- expected_values:
+    BLAZER_EOT_DA11: 95
+  response: 7E80462153E87
