@@ -4,8 +4,8 @@ test_cases:
     BLAZER_TRANS_ISS: 0
   response: 7EA056219410000
 - expected_values:
-    BLAZER_TRANS_ISS: 1663.5
-  response: 7EA0562194119FE
+    BLAZER_TRANS_ISS: 1663.75
+  response: 7EA0562194119FF
 - expected_values:
     BLAZER_TRANS_ISS: 1887
   response: 7EA056219411D7C
