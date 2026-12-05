@@ -4,6 +4,9 @@ test_cases:
     BLAZER_TP_FL: 217.25
   response: 641056250050D94
 - expected_values:
+    BLAZER_TP_FL: 220
+  response: 641056250050DC0
+- expected_values:
     BLAZER_TP_FL: 222.75
   response: 641056250050DEC
 - expected_values:
