@@ -4,5 +4,5 @@ test_cases:
     BLAZER_EOT: 15
   response: 7E80462005C37
 - expected_values:
-    BLAZER_EOT: 100
-  response: 7E80462005C8C
+    BLAZER_EOT: 105
+  response: 7E80462005C91
