@@ -1,0 +1,14 @@
+command_id: 7E2.7EA.222862
+test_cases:
+- expected_values:
+    BLAZER_TRANS_P: 4432
+  response: 7EA056228621150
+- expected_values:
+    BLAZER_TRANS_P: 12300
+  response: 7EA05622862300C
+- expected_values:
+    BLAZER_TRANS_P: 15597
+  response: 7EA056228623CED
+- expected_values:
+    BLAZER_TRANS_P: 20794
+  response: 7EA05622862513A

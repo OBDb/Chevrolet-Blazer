@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.222434
+test_cases:
+- expected_values:
+    BLAZER_ECM_AXLE_TQ_DRIVER_REQ: -285
+  response: 7E80562243456E9
+- expected_values:
+    BLAZER_ECM_AXLE_TQ_DRIVER_REQ: 249
+  response: 7E80562243458FF
+- expected_values:
+    BLAZER_ECM_AXLE_TQ_DRIVER_REQ: 257
+  response: '7E8056224345907'
+- expected_values:
+    BLAZER_ECM_AXLE_TQ_DRIVER_REQ: 1587
+  response: 7E8056224345E39
