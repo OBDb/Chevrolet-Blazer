@@ -7,5 +7,5 @@ test_cases:
     BLAZER_M_CTRL_MODULE_V: 12.261
   response: 7E8056200422FE5
 - expected_values:
-    BLAZER_M_CTRL_MODULE_V: 13.838
-  response: 7E805620042360E
+    BLAZER_M_CTRL_MODULE_V: 14.744
+  response: '7E8056200423998'

@@ -4,5 +4,5 @@ test_cases:
     BLAZER_TC_SLIP_VSS: 0
   response: 7EA056219910000
 - expected_values:
-    BLAZER_TC_SLIP_VSS: 26.5
-  response: 7EA0562199100D4
+    BLAZER_TC_SLIP_VSS: 27.125
+  response: 7EA0562199100D9

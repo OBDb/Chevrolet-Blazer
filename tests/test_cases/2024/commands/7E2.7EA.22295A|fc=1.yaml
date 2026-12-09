@@ -4,5 +4,5 @@ test_cases:
     BLAZER_TF_T_FLTED: 72
   response: 7EA0462295A70
 - expected_values:
-    BLAZER_TF_T_FLTED: 88
-  response: 7EA0462295A80
+    BLAZER_TF_T_FLTED: 89
+  response: 7EA0462295A81
