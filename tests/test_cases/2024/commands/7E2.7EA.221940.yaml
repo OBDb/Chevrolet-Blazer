@@ -4,5 +4,5 @@ test_cases:
     BLAZER_ATF_T: 2
   response: 7EA046219402A
 - expected_values:
-    BLAZER_ATF_T: 101
-  response: 7EA046219408D
+    BLAZER_ATF_T: 102
+  response: 7EA046219408E
