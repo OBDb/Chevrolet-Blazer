@@ -1,8 +1,8 @@
 command_id: 241.641.225006
 test_cases:
 - expected_values:
-    BLAZER_TP_FR: 200.75
-  response: 641056250060C8C
+    BLAZER_TP_FR: 198
+  response: 641056250060C60
 - expected_values:
     BLAZER_TP_FR: 209
   response: 641056250060D10
